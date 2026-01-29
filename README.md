@@ -1,6 +1,6 @@
 # 🌤️ Air Quality Checker (Latitude & Longitude Based)
 
-A simple frontend web application that allows users to enter **latitude and longitude coordinates** and fetch **air quality data** using an external API. The app displays AQI and major pollutant levels in a clean weather-themed UI.
+A simple frontend web application that allows users to enter **latitude and longitude coordinates** and fetch **air quality data** using an external API. The app displays AQI and major pollutant levels in a clean UI.
 
 This project helps in learning:
 
@@ -37,7 +37,7 @@ This project helps in learning:
 
 - HTML5
 - CSS3
-- JavaScript (Vanilla JS)
+- JavaScript
 - Fetch API
 - RapidAPI — Air Quality API
 
@@ -59,7 +59,7 @@ project-folder/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/pavanparitala09/Weather-Detection.git
+git clone https://https://github.com/pavanparitala09/Weather-Detection.git
 cd Weather-Detection
-
-NOTE : Go to line 28 and replace and add your Rapid Api Key: 
+```
+NOTE :Before running the project Go to line 28 and  and add your Rapid Api Key: 
