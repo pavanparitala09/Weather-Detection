@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Coordinates</title>
+  <style>
+    /* Weather theme styling */
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #87ceeb, #f0f8ff);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .weather-card {
+      background: rgba(255, 255, 255, 0.9);
+      padding: 2rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+      text-align: center;
+      width: 300px;
+      margin-left: 150px;
+    }
+
+    .weather-card h1 {
+      margin-bottom: 1rem;
+      color: #333;
+    }
+
+    .input-group {
+      margin-bottom: 1rem;
+      text-align: left;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 0.3rem;
+      font-weight: bold;
+      color: #444;
+    }
+
+    input {
+      width: 100%;
+      padding: 0.5rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+
+    input:focus {
+      border-color: #1e90ff;
+      outline: none;
+      box-shadow: 0 0 6px rgba(30,144,255,0.5);
+    }
+
+    .btn {
+      margin-top: 1rem;
+      padding: 0.6rem 1.2rem;
+      background: #1e90ff;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #0d6efd;
+    }
+    .result {
+  max-width: 320px;
+  margin: 2rem auto;
+  padding: 1.5rem;
+  border-radius: 10px;
+  background: linear-gradient(to bottom, #e0f7fa, #ffffff);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #333;
+  display: none;
+  flex-direction: column;
+}
+
+.result-title {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 1.6rem;
+  text-align: center;
+  color: #0077b6; /* sky blue accent */
+}
+
+.result-item {
+  margin: 0.4rem 0;
+  padding: 0.4rem 0.6rem;
+  border-bottom: 1px solid #d0e7f9;
+  font-size: 1rem;
+}
+
+.result-item:last-child {
+  border-bottom: none;
+}
+
+.result-item::before {
+  content: "🌤️ ";
+  font-size: 1.1rem;
+  color: #ffb703; /* sunny accent */
+}
+  </style>
+</head>
+<body>
+    <form id = "form">
+  <div class="weather-card">
+    <h1>Weather Checker</h1>
+    <div class="input-group">
+      <label for="latitude">Latitude</label>
+      <input type="number" id="latitude" name="latitude" placeholder="e.g., 17.3850" step="0.1">
+    </div>
+    <div class="input-group">
+      <label for="longitude">Longitude</label>
+      <input type="number" id="longitude" name="longitude" placeholder="e.g., 78.4867" step="0.000001">
+    </div>
+    <button type = "submit">Check Air Quality</button>
+  </div>
+  <div id="errorMessage" style="color:red; display:none;"></div>
+
+  </form>
+  <div class="result" id = "result">
+  <h1 class="result-title">Air Quality</h1>
+  <p class="result-item">AQI: <span id="aqi"></span></p>
+  <p class="result-item">CO: <span id="co"></span></p>
+  <p class="result-item">NO2: <span id="no2"></span></p>
+  <p class="result-item">O3: <span id="o3"></span></p>
+  <p class="result-item">PM2.5:<span id="pm2"></span> </p>
+  <p class="result-item">PM10: <span id="pm10"></span></p>
+  <p class="result-item">SO2: <span id="so2"></span></p>
+</div>
+<script src="index.js"></script>
+</body>
+</html>
